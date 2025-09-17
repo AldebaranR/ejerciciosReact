@@ -1,0 +1,74 @@
+/* Contenedor principal */
+.twiter-follow-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #000; /* Fondo negro como Twitter */
+  padding: 12px 16px;
+  border-bottom: 1px solid #2f3336; /* Línea divisoria */
+  max-width: 420px;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+/* Header con avatar y texto */
+.twiter-follow-card__header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Avatar circular */
+.twiter-follow-card__avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Información del usuario */
+.twiter-follow-card__info {
+  display: flex;
+  flex-direction: column;
+}
+
+.twiter-follow-card__info strong {
+  font-size: 15px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.twiter-follow-card__info-userName {
+  font-size: 14px;
+  color: #71767b; /* Gris para el username */
+}
+
+/* Botón Seguir */
+.twiter-follow-card__button {
+  background-color: #fff;
+  color: #000;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 6px 16px;
+  border-radius: 9999px; /* Botón redondo */
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.twiter-follow-card__button:hover {
+  background-color: #e6e6e6;
+}
+
+/* Estado "Siguiendo" */
+.twiter-follow-card__button.is-following {
+  background-color: transparent;
+  color: #fff;
+  border: 1px solid #536471;
+}
+
+.twiter-follow-card__button.is-following:hover {
+  background-color: rgba(239, 35, 60, 0.1);
+  color: #ef233c;
+  border-color: #ef233c;
+}
